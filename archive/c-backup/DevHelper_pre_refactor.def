@@ -1,0 +1,10 @@
+LIBRARY DevHelper
+EXPORTS
+    IdentifyPlugIn
+    RegisterCallback
+    CreateMenuItem
+    OnMenuClick
+    OnCreate
+    OnDestroy
+    OnActivate
+    Configure

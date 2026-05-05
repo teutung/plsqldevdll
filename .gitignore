@@ -1,0 +1,24 @@
+# Compiled DLL
+bin/*.dll
+bin/*.a
+bin/*.o
+bin/*.obj
+
+# Compiled output
+*.exe
+*.o
+*.obj
+*.lib
+*.exp
+
+# History files (auto-generated at runtime)
+SQL Historys.txt
+SQL Historys.html
+
+# IDE
+*.swp
+*.swo
+*~
+
+# Build artifacts
+/build/
